@@ -7,3 +7,5 @@ services:
     restart: always
     ports:
       - "9002:80"
+    volumes:
+      - /data/compose/2/html:/usr/share/nginx/html
