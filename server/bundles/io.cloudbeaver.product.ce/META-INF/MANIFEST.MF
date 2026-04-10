@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Vendor: DBeaver Corp
+Bundle-Name: Cloudbeaver Community Product
+Bundle-SymbolicName: io.cloudbeaver.product.ce;singleton:=true
+Bundle-Version: 26.0.3.qualifier
+Bundle-Release-Date: 20260420
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-ActivationPolicy: lazy
+Require-Bundle: io.cloudbeaver.server.ce
+Automatic-Module-Name: io.cloudbeaver.product.ce

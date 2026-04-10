@@ -1,0 +1,49 @@
+{
+  "extends": "@cloudbeaver/tsconfig/tsconfig.json",
+  "exclude": [
+    "**/node_modules",
+    "lib/**/*"
+  ],
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib",
+    "tsBuildInfoFile": "lib/tsconfig.tsbuildinfo",
+    "composite": true
+  },
+  "references": [
+    {
+      "path": "../../common-typescript/@dbeaver/cli"
+    },
+    {
+      "path": "../core-authentication"
+    },
+    {
+      "path": "../core-cli"
+    },
+    {
+      "path": "../core-di"
+    },
+    {
+      "path": "../core-localization"
+    },
+    {
+      "path": "../core-root"
+    },
+    {
+      "path": "../core-settings"
+    },
+    {
+      "path": "../core-storage"
+    },
+    {
+      "path": "../core-utils"
+    }
+  ],
+  "include": [
+    "__custom_mocks__/**/*",
+    "src/**/*",
+    "src/**/*.json",
+    "src/**/*.css",
+    "src/**/*.scss"
+  ]
+}

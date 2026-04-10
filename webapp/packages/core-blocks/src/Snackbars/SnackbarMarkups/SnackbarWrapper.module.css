@@ -1,0 +1,44 @@
+/*
+ * CloudBeaver - Cloud Database Manager
+ * Copyright (C) 2020-2024 DBeaver Corp and others
+ *
+ * Licensed under the Apache License, Version 2.0.
+ * you may not use this file except in compliance with the License.
+ */
+
+.notification {
+  composes: theme-background-surface theme-text-on-surface from global;
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+  width: 500px;
+  margin-bottom: 16px;
+  margin-left: 16px;
+  padding: 16px 16px;
+  line-height: 1.5;
+  opacity: 0;
+  border-radius: var(--theme-group-element-radius);
+  transition:
+    opacity var(--duration-slow) var(--ease-smooth),
+    transform var(--duration-slowest) var(--ease-smooth);
+  transform: translateX(-100%);
+
+  &.mounted {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  &.closing {
+    opacity: 0;
+    transform: translateX(-100%);
+    transition:
+      opacity var(--duration-slowest) var(--ease-smooth),
+      transform var(--duration-slowest) var(--ease-smooth);
+  }
+}
+
+.iconButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}

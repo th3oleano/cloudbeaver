@@ -1,0 +1,16 @@
+fragment DatabaseConnection on ConnectionInfo {
+  id
+  projectId
+  name
+  description
+  driverId
+  connected
+  readOnly
+  folder
+  nodePath
+  features
+  supportedDataFormats
+  canViewSettings
+  canEdit
+  canDelete
+}

@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Vendor: DBeaver Corp
+Bundle-Name: Cloudbeaver Web Service - Authentication
+Bundle-SymbolicName: io.cloudbeaver.service.auth;singleton:=true
+Bundle-Version: 1.0.143.qualifier
+Bundle-Release-Date: 20260420
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-ActivationPolicy: lazy
+Require-Bundle: io.cloudbeaver.server.ce
+Automatic-Module-Name: io.cloudbeaver.service.auth
+Export-Package: io.cloudbeaver.service.auth

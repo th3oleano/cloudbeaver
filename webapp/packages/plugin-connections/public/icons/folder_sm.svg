@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #3387c5;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="12" y="9" width="1" height="7"/>
+  <rect class="cls-1" x="12" y="9" width="1" height="7" transform="translate(0 25) rotate(-90)"/>
+  <polygon class="cls-1" points="8 13 2 13 2 5 14 5 14 8 15 8 15 4 8.5 4 6.5 2 1 2 1 14 8 14 8 13"/>
+</svg>

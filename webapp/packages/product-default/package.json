@@ -1,0 +1,56 @@
+{
+  "name": "@cloudbeaver/product-default",
+  "type": "module",
+  "sideEffects": [
+    "./lib/module.js",
+    "./lib/index.js",
+    "src/**/*.ts",
+    "src/**/*.scss",
+    "public/**/*",
+    "src/**/*.css"
+  ],
+  "version": "26.0.3",
+  "description": "CloudBeaver Community",
+  "license": "DBeaver Corp",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./*"
+  },
+  "browserslist": [
+    "extends @cloudbeaver/browserslist-config"
+  ],
+  "scripts": {
+    "build": "rimraf --glob dist && yarn workspaces foreach -Ap --include '@cloudbeaver/core-sdk' run gql:gen && yarn tsc -b",
+    "bundle": "yarn build && vite build --mode production",
+    "dev": "yarn build && concurrently -P -k \"yarn workspaces foreach -Ap --include '@cloudbeaver/core-sdk' run gql:gen:dev\" \"vite {@}\"",
+    "lint": "eslint ./src/ --ext .ts,.tsx",
+    "version:set": "yarn core-cli-set-version",
+    "validate-dependencies": "core-cli-validate-dependencies"
+  },
+  "dependencies": {
+    "@cloudbeaver/core-browser": "workspace:*",
+    "@cloudbeaver/plugin-sso": "workspace:*",
+    "@cloudbeaver/plugin-tailwindcss-theme": "workspace:*",
+    "@cloudbeaver/product-base": "workspace:*",
+    "@cloudbeaver/product-default-impl": "workspace:*",
+    "react": "^19",
+    "react-dom": "^19",
+    "tslib": "^2",
+    "vite": "^7"
+  },
+  "product": {
+    "name": "CloudBeaver Community"
+  },
+  "devDependencies": {
+    "@cloudbeaver/browserslist-config": "workspace:*",
+    "@cloudbeaver/core-cli": "workspace:*",
+    "@cloudbeaver/tsconfig": "workspace:*",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^9",
+    "rimraf": "^6",
+    "sass": "^1",
+    "tailwindcss": "4.0.7",
+    "typescript": "^5"
+  }
+}

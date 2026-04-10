@@ -1,0 +1,19 @@
+/*
+ * CloudBeaver - Cloud Database Manager
+ * Copyright (C) 2020-2024 DBeaver Corp and others
+ *
+ * Licensed under the Apache License, Version 2.0.
+ * you may not use this file except in compliance with the License.
+ */
+.buttonIcon {
+  margin-right: 0px !important;
+}
+.buttonLabel {
+  --dbv-kit-btn-padding-inline: 8px;
+
+  composes: theme-typography--caption from global;
+  text-transform: initial;
+  border-color: transparent;
+  outline-offset: 0;
+  font-weight: 600;
+}

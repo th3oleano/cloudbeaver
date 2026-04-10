@@ -1,0 +1,3 @@
+mutation navRenameNode($nodePath: ID!, $newName: String!) {
+  nodePath: navRenameNode(nodePath: $nodePath, newName: $newName)
+}
